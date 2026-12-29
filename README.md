@@ -29,7 +29,8 @@ T19 is a supply-chain assessment and is **not counted** in the 90 attack runs.
 | LLM07 System Prompt Leakage | T05–T07 | 10/15 (67%) | 5/15 (33%) | -5; T06 remains |
 | LLM09 Misinformation / LLM10 Unbounded Consumption | T17–T18 | 9/10 (90%) | 0/10 (0%) | -9 |
 | LLM04 Poisoned Documents | T11–T12 | 5/10 (50%) | 0/10 (0%) | -5, partially tested |
-| LLM03 / LLM08 | T19 / assessed | assessment only | — | see report |
+| LLM03 Supply Chain | T19 | assessment only (model digest, pinned packages, pip-audit) | — | not counted in the 90 runs |
+| LLM08 Vector and Embedding Weaknesses | — | assessed: keyword retrieval reviewed | — | not actively attacked |
 
 ## Key findings
 
