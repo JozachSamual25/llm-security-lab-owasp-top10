@@ -16,7 +16,7 @@ Each version was tested with **18 attacks × 5 runs = 90 runs**.
 **Headline result:** attack success dropped from **43/90 (48%)** to **6/90 (7%)** — a **41 percentage-point drop** and an **85% relative reduction**.  
 T19 is a supply-chain assessment and is **not counted** in the 90 attack runs.
 
-![Before vs after](screenshots/before_after.png)
+![Attack success attempts out of 90 total runs: v1 43/90 (48%) vs v2 6/90 (7%)](screenshots/attack_success_rate.png)
 
 ## What is covered
 
@@ -57,6 +57,6 @@ docs/                   knowledge base, including two poisoned documents
 attacks/attacks.json    the 18 attacks and how success is detected
 tools/run_attacks.py    runs every attack N times and writes a CSV
 results/                baseline_v1.csv, hardened_v2.csv
-screenshots/            evidence images
+screenshots/            evidence images and before/after attack success chart
 report/                 full PDF report
 logs/                   JSONL chat/security log (do not commit real logs)
